@@ -1,4 +1,4 @@
-<p align="center"><img width=600 src="https://github.com/maximilionus/A2ATA3/blob/fatigue_system/git_data/docs/img/a2ata3_logo_cut.png" alt="a2ata3_logo" /></p>
+<p align="center"><img width=600 src="https://i.imgur.com/9QpRrui.png" alt="a2ata3_logo" /></p>
 
 <hr />
 
@@ -13,7 +13,7 @@
 
 <li>All files that located in <code>/git_data/</code> are used by git repository and don't get used by modification.</li>
 
-<li><code>a2a_anims</code>, <code>a2a_data</code> and <code>a2a_fatigue</code> are the part of <strong>A2ATA3</strong> mod and must have a prefix <code>a2ata3</code> when building.</li>
+<li><code>a2a_anims</code> and <code>a2a_data</code> are the part of <strong>A2ATA3</strong> mod and must have a prefix <code>a2ata3</code> when building.</li>
 </ul>
 
 <h4 id="_branches_"><em>Branches:</em></h4>
@@ -23,10 +23,7 @@
 
 <li><a href="https://github.com/maximilionus/A2ATA3/tree/dev_build"><code>dev_build</code></a> - main wip branch with fixes and other stuff.</li>
 
-<li><a href="https://github.com/maximilionus/A2ATA3/tree/modular_animations"><code>modular_animations</code></a> - wip feature with modular animations.</li>
-
-<li><a href="https://github.com/maximilionus/A2ATA3/tree/fatigue_system"><code>fatigue_system</code></a> - wip feature : A2 style fatigue system for player.</li>
-</ul>
+<li><a href="https://github.com/maximilionus/A2ATA3/tree/modular_animations"><code>modular_animations</code></a> - wip feature with modular animations.</li></ul>
 
 <h4 id="_linkstomod_"><em>Links to mod</em>:</h4>
 
