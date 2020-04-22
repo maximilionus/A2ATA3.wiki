@@ -9,7 +9,7 @@
 <h4 id="_githubrepositoryinfo_"><em>GitHub repository info:</em></h4>
 
 <ul>
-<li>All source files are shared under <a href="https://github.com/maximilionus/A2ATA3/blob/master/LICENSE">GNU General Public License v3.0</a>.</li>
+<li>All source files are shared under <a href="https://github.com/maximilionus/A2ATA3/blob/master/LICENSE">APL-SA</a>.</li>
 
 <li>All files that located in <code>/git_data/</code> are used by git repository and don't get used by modification.</li>
 
